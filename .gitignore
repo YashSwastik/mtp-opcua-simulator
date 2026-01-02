@@ -1,0 +1,24 @@
+# Build output
+bin/
+obj/
+
+# Visual Studio
+.vs/
+*.user
+*.suo
+
+# Executables & debug
+*.exe
+*.pdb
+*.dll
+
+# Databases
+*.db
+ua_nodes
+
+# Security
+pki/
+
+# OS junk
+Thumbs.db
+.DS_Store
